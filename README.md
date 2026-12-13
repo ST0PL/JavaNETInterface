@@ -1,6 +1,6 @@
 # JavaNETInterface
 ---
-[![nuget version](https://img.shields.io/badge/nuget-v1.0.0-blue)](https://www.nuget.org/packages/ST0PL.JavaNETInterface)
+[![nuget version](https://shields.io/nuget/v/ST0PL.JavaNETInterface)](https://www.nuget.org/packages/ST0PL.JavaNETInterface)
 
 **JNI and JVMTI wrappers for C# NativeAOT**
 > [!NOTE]
